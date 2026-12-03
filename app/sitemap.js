@@ -12,6 +12,7 @@ export default function sitemap() {
     ...(gallery.length || pageContent.pictures.trim() ? ['/pictures/'] : []),
     ...(pageContent.about.trim() ? ['/aboutwebsite/'] : []),
     '/idiofid/',
+    '/study/',
     ...papers.map((p) => `/publications/${p.id}/`),
     ...people.map((p) => `/people/${p.id}/`),
   ].map((path) => ({ url: `${site.url}${path}` }));
