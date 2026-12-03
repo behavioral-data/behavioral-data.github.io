@@ -17,7 +17,7 @@ const FACTS = [
   { value: 'Up to $1,000', detail: '$25 per session plus a completion bonus' },
   { value: 'About 6 months', detail: 'Up to about two hours a week' },
   { value: 'Fully remote', detail: 'On Zoom, from the US or Canada' },
-  { value: 'Confidential', detail: 'Your answers go only to the research team' },
+  { value: 'Private', detail: 'The research team will not be reading your AI transcripts' },
 ];
 
 // Full logos on wide screens, marks only on phones (see .logos--full and .logos--marks).
@@ -103,8 +103,7 @@ export default function Study() {
               </h1>
               <p className="poster__lede">
                 A paid University of Washington research study for adults in the US and Canada who
-                have used AI chatbots, like ChatGPT or Claude, for six months or more. You join as a
-                co-researcher, not a test subject.
+                have used AI chatbots, like ChatGPT or Claude, for six months or more.
               </p>
               <dl className="facts">
                 {FACTS.map((fact) => (
