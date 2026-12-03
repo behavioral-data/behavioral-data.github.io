@@ -15,14 +15,6 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      # @coralmind/brand is a private git dependency. BRAND_READ_TOKEN is a fine-grained
-      # token with Contents: read on coralmind/brand. npm 11.12 cannot prepare git
-      # dependencies, so pin a newer npm first.
-      - run: npm install -g npm@11.21.3
-      - name: Authenticate to coralmind/brand
-        env:
-          BRAND_READ_TOKEN: ${{ secrets.BRAND_READ_TOKEN }}
-        run: git config --global url."https://x-access-token:${BRAND_READ_TOKEN}@github.com/".insteadOf "ssh://git@github.com/"
       - run: npm ci
       - uses: actions/setup-python@v7.0.0
         with:

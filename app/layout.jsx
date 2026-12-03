@@ -1,7 +1,7 @@
 import { site } from '@/lib/content';
 
 // The root layout holds no styles. Lab pages get the lab shell and globals.css from
-// app/(lab)/layout.jsx; /study/ gets the CoralMind brand styles from app/study/layout.jsx.
+// app/(lab)/layout.jsx; /study/ gets its own styles from app/study/layout.jsx.
 export const metadata = {
   metadataBase: new URL(site.url),
   title: {
