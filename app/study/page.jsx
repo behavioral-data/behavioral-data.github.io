@@ -1,8 +1,8 @@
 import PageHeading from '@/components/page-heading';
 
-// Replace these two placeholders with the live links before deploying.
-const SCREENER_URL = 'https://SCREENER_URL';
-const QNA_SIGNUP_URL = 'https://QNA_SIGNUP_URL';
+// UW Qualtrics: screening survey (Screening Survey v4) and the anonymous Q&A call sign-up.
+const SCREENER_URL = 'https://uwashington.qualtrics.com/jfe/form/SV_cOMk4Odj2uwH1QO';
+const QNA_SIGNUP_URL = 'https://uwashington.qualtrics.com/jfe/form/SV_78qGMorpWL8nSZM';
 const CONTACT_EMAIL = 'advaitmb@uw.edu';
 
 const QNA_CALLS = [
