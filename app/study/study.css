@@ -1,0 +1,129 @@
+/* App-specific layout for the /study/ flyer. Brand values come only from
+   @coralmind/brand tokens (no hex codes here); see the brand docs/extending.md. */
+
+.study-skip {
+  position: absolute;
+  left: var(--space-4);
+  top: -4rem;
+  z-index: 10;
+  background: var(--cm-white);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-control);
+}
+.study-skip:focus {
+  top: var(--space-4);
+}
+
+.cm-site-header__brand {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.study-hero {
+  background: var(--bg-band);
+}
+.study-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: var(--space-7);
+  align-items: start;
+}
+.study-hero h1 {
+  font-size: clamp(2.25rem, 5.5vw, var(--fs-h1));
+  max-width: 16ch;
+}
+.study-hero__lede {
+  font-size: var(--fs-h5);
+  max-width: var(--measure-intro);
+}
+.study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+.study-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  padding: 0;
+  margin: var(--space-5) 0 0;
+}
+.study-chips li {
+  margin: 0;
+}
+.study-glance h2 {
+  font-size: var(--fs-h4);
+}
+.study-glance dl {
+  margin: 0;
+}
+.study-glance dt {
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+.study-glance dd {
+  margin: 0 0 var(--space-4);
+}
+.study-glance dd:last-child {
+  margin-bottom: 0;
+}
+
+.study-prose {
+  max-width: var(--measure);
+}
+
+.study-band {
+  background: var(--bg-band);
+}
+.study-calls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-6);
+}
+.study-calls li {
+  margin: 0;
+}
+.study-calls h3 {
+  font-size: var(--fs-h4);
+  margin-bottom: var(--space-2);
+}
+.study-calls p {
+  margin: 0;
+}
+
+.study-footer {
+  background: var(--cm-soft-blue);
+  font-size: var(--fs-caption);
+}
+.study-footer__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-6);
+  padding-block: var(--space-6);
+}
+.study-footer p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 860px) {
+  .study-hero__grid,
+  .study-footer__inner {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .study-calls {
+    grid-template-columns: 1fr;
+  }
+  .cm-cta-band {
+    padding: var(--space-6) var(--space-5);
+  }
+}
