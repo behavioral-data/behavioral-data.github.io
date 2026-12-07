@@ -159,7 +159,6 @@ main:focus {
 .poster__body {
   display: flex;
   flex-direction: column;
-  gap: 24px;
   padding: 64px 64px 0;
 }
 .poster__title {
@@ -171,21 +170,25 @@ main:focus {
 }
 .poster__lede {
   max-width: 800px;
+  margin-top: 28px;
   font-size: 22px;
   line-height: 1.42;
 }
 .facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px 32px;
-  padding-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, max-content) minmax(0, 1fr);
+  gap: 24px 48px;
+  margin-top: 40px;
 }
 .fact {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  flex: 1 1 200px;
-  max-width: 262px;
+  gap: 10px;
+}
+/* The detail wraps inside the width of its value, so each column is as wide as its text */
+.fact:not(:last-child) .fact__detail {
+  width: 0;
+  min-width: 100%;
 }
 .fact__value {
   font-size: 28px;
@@ -203,7 +206,7 @@ main:focus {
   flex-direction: column;
   gap: 12px;
   max-width: 880px;
-  padding-top: 8px;
+  margin-top: 40px;
 }
 .needs__title {
   font-size: 20px;
@@ -227,7 +230,7 @@ main:focus {
 .needs__list li::before {
   content: '';
   position: absolute;
-  top: 0.3em;
+  top: 0.18em;
   left: 2px;
   width: 6px;
   height: 11px;
@@ -265,6 +268,9 @@ main:focus {
 }
 .tab--outline:hover {
   background: var(--outline-hover);
+}
+.tab__line {
+  display: block;
 }
 .tab__action {
   font-size: 28px;
@@ -410,9 +416,15 @@ main:focus {
   .page {
     padding-inline: 40px;
   }
-  .fact {
-    flex-basis: calc(50% - 16px);
-    max-width: none;
+}
+@media (max-width: 1240px) {
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+  .fact:not(:last-child) .fact__detail {
+    width: auto;
+    min-width: 0;
   }
 }
 
@@ -455,8 +467,10 @@ main:focus {
       center;
   }
   .poster__body {
-    gap: 20px;
     padding: 32px 24px 0;
+  }
+  .poster__lede {
+    margin-top: 20px;
   }
   .poster__title {
     letter-spacing: -0.01em;
@@ -465,12 +479,15 @@ main:focus {
     font-size: 18px;
   }
   .facts {
-    flex-direction: column;
-    gap: 16px;
-    padding-top: 12px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 28px;
   }
   .fact {
-    flex-basis: auto;
+    gap: 8px;
+  }
+  .needs {
+    margin-top: 28px;
   }
   .fact__value {
     font-size: 22px;

@@ -18,16 +18,16 @@ const TITLE = 'Co-design how AI chatbots are tested for safety and understand yo
 const APPS = 'ChatGPT, Claude, Gemini, Grok or Character.AI';
 
 const QNA_CALLS = [
-  'Thursday, December 17, 10–11 AM Pacific',
-  'Saturday, December 19, 1–2 PM Pacific',
+  'Thursday, December 17, 10–11 AM Pacific (1–2 PM Eastern)',
+  'Saturday, December 19, 1–2 PM Pacific (4–5 PM Eastern)',
 ];
-const QNA_CALLS_SHORT = 'Thu Dec 17, 10–11 AM PT or Sat Dec 19, 1–2 PM PT';
+const QNA_CALLS_SHORT = ['Thu Dec 17, 10–11 AM PT (1–2 PM ET)', 'Sat Dec 19, 1–2 PM PT (4–5 PM ET)'];
 
 const VAULT = 'your vault, a private space only you can see';
 
 const FACTS = [
   { value: 'Up to $1,000', detail: '$25 per session plus a completion bonus' },
-  { value: 'Starts Feb 2027', detail: 'About six months, up to 20 paid sessions' },
+  { value: 'Starts Feb 2027', detail: 'Up to six months, about 20 paid sessions' },
   { value: 'Fully remote', detail: 'On Zoom, from the US or Canada' },
   {
     value: 'Private',
@@ -39,10 +39,8 @@ const NEEDS = [
   'be an adult in the US or Canada who’s used AI chatbots for at least six months in total',
   'read and speak English',
   'have a laptop or desktop computer and a reliable internet connection',
-  `have your past conversations in ${APPS} that you can still open, and be willing to export them from the app into your vault, a private space in our study tool that only you can see`,
-  'be OK with all sessions being recorded on Zoom',
-  'have a free Discord account, or make one when you join',
-  'have time for up to 20 sessions over about six months, starting in February 2027',
+  `have your past conversations in ${APPS} that you can still open`,
+  'be able to set aside 1–2 hours every week until the study ends (no more than six months)',
 ];
 
 // Full logos on wide screens, marks only on phones (see .logos--full and .logos--marks).
@@ -155,7 +153,13 @@ export default function Study() {
               <a className="tab tab--outline" href={QNA_SIGNUP_URL}>
                 <span className="tab__kicker">Questions first?</span>
                 <span className="tab__action">Join a one-hour Q&amp;A call</span>
-                <span className="tab__note">{QNA_CALLS_SHORT}</span>
+                <span className="tab__note">
+                  {QNA_CALLS_SHORT.map((call) => (
+                    <span className="tab__line" key={call}>
+                      {call}
+                    </span>
+                  ))}
+                </span>
               </a>
             </div>
           </section>
@@ -179,36 +183,40 @@ export default function Study() {
             </DetailRow>
             <DetailRow question="What will I do?">
               <p>
-                <strong>Understand your own AI use.</strong> Look back at the AI conversations that
-                mattered to you through at-home tasks, one-on-one sessions, group sessions and weekly
-                reflections. Together, we’ll build a persona of you, which is a short sketch of how
-                you talk with chatbots. You will use this persona in our tool to simulate
-                conversations with a chatbot based on your experiences with AI, and tell us whether
-                it captures the experiences you have had with AI chatbots. These simulation-based
+                <strong>Understand your own AI use.</strong> First, you’ll download your past
+                conversations from the chatbot apps you’ve used and add them to your vault, a private
+                space in our study tool that only you can see. Look back at the AI conversations that mattered to you through
+                at-home tasks, one-on-one sessions, group sessions and weekly reflections. Together, we’ll build a persona of you, which is a short sketch of how
+                you talk with chatbots. You’ll use this persona in our tool to simulate
+                conversations between “you” and a chatbot, and tell us whether they match your real
+                experiences. These simulation-based
                 exercises will help you reflect on your experiences, and help all of us work out how
                 AI chatbots should be tested.
               </p>
               <p>
-                <strong>Help shape how AI chatbots are tested.</strong> Through the study, you will
-                define what healthy AI use, and help or harm from AI, mean for you, and check whether
-                the current methods of safety testing capture your definitions well. You will work
+                <strong>Help shape how AI chatbots are tested.</strong> Through the study, you’ll
+                define, in your own words, what healthy AI use looks like for you and what helps or
+                harms you, and check whether today’s safety tests pick up what matters to you. You will work
                 with a small group of paid co-researchers on how AI chatbots should be tested.
               </p>
               <p>
-                There are up to 20 paid sessions. Most are on Zoom, and some are at-home tasks.
-                We’ll also stay in touch through a private Discord group for the study.
+                There are about 20 paid sessions. Most are on Zoom, and some are at-home tasks.
+                We’ll also stay in touch through a private Discord group for the study, so you’ll
+                need a free Discord account.
               </p>
             </DetailRow>
             <DetailRow question="How much time?">
               <p>
                 We’ll have a welcome meeting with the whole group in the last week of January, and
-                the sessions start in {STUDY_START}. The study runs for about six months, with up to
-                20 paid sessions. It’s fully remote, and the group shapes the schedule together.
+                the sessions start in {STUDY_START}. The study runs for no more than six months,
+                with about 20 paid sessions, and takes 1–2 hours a week. Some of that time, like the
+                weekly reflections, is unpaid. It’s fully remote, and the group shapes the schedule
+                together.
               </p>
             </DetailRow>
             <DetailRow question="How am I paid?">
               <p>
-                You get $25 for each session you attend, paid as an e-gift card after each study
+                You get $25 for each session you complete, paid as an e-gift card after each study
                 phase (about every 1.5 to 2 months). When you finish the study, you also get a bonus
                 equal to your session payments. That’s up to $1,000 in total.
               </p>
@@ -279,7 +287,7 @@ export default function Study() {
         </main>
 
         <footer className="footer">
-          <p>If you’re going through a crisis right now, please wait and join a later study.</p>
+          <p>If you’re going through a crisis right now, please look after yourself first and wait to apply.</p>
           <p>
             If you are struggling right now, call or text 988 (US and Canada). In the US, you can
             also text HOME to 741741.
