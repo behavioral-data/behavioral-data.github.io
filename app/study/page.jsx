@@ -21,7 +21,10 @@ const QNA_CALLS = [
   'Thursday, December 17, 10–11 AM Pacific (1–2 PM Eastern)',
   'Saturday, December 19, 1–2 PM Pacific (4–5 PM Eastern)',
 ];
-const QNA_CALLS_SHORT = ['Thu Dec 17, 10–11 AM PT (1–2 PM ET)', 'Sat Dec 19, 1–2 PM PT (4–5 PM ET)'];
+const QNA_CALLS_SHORT = [
+  'Thu Dec 17, 10–11 AM PT (1–2 PM ET)',
+  'Sat Dec 19, 1–2 PM PT (4–5 PM ET)',
+];
 
 const VAULT = 'your vault, a private space only you can see';
 
@@ -184,20 +187,21 @@ export default function Study() {
             <DetailRow question="What will I do?">
               <p>
                 <strong>Understand your own AI use.</strong> First, you’ll download your past
-                conversations from the chatbot apps you’ve used and add them to your vault, a private
-                space in our study tool that only you can see. Look back at the AI conversations that mattered to you through
-                at-home tasks, one-on-one sessions, group sessions and weekly reflections. Together, we’ll build a persona of you, which is a short sketch of how
-                you talk with chatbots. You’ll use this persona in our tool to simulate
-                conversations between “you” and a chatbot, and tell us whether they match your real
-                experiences. These simulation-based
-                exercises will help you reflect on your experiences, and help all of us work out how
-                AI chatbots should be tested.
+                conversations from the chatbot apps you’ve used and add them to your vault, a
+                private space in our study tool that only you can see. Look back at the AI
+                conversations that mattered to you through at-home tasks, one-on-one sessions, group
+                sessions and weekly reflections. Together, we’ll build a persona of you, which is a
+                short sketch of how you talk with chatbots. You’ll use this persona in our tool to
+                simulate conversations between “you” and a chatbot, and tell us whether they match
+                your real experiences. These simulation-based exercises will help you reflect on
+                your experiences, and help all of us work out how AI chatbots should be tested.
               </p>
               <p>
                 <strong>Help shape how AI chatbots are tested.</strong> Through the study, you’ll
                 define, in your own words, what healthy AI use looks like for you and what helps or
-                harms you, and check whether today’s safety tests pick up what matters to you. You will work
-                with a small group of paid co-researchers on how AI chatbots should be tested.
+                harms you, and check whether today’s safety tests pick up what matters to you. You
+                will work with a small group of paid co-researchers on how AI chatbots should be
+                tested.
               </p>
               <p>
                 There are about 20 paid sessions. Most are on Zoom, and some are at-home tasks.
@@ -271,8 +275,7 @@ export default function Study() {
               </h2>
               <p>
                 Fill out the screening survey by {SCREENER_CLOSES}. Have questions first? Join a
-                Q&amp;A call or email us at{' '}
-                <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+                Q&amp;A call or email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
               </p>
             </div>
             <div className="closing__actions">
@@ -287,7 +290,10 @@ export default function Study() {
         </main>
 
         <footer className="footer">
-          <p>If you’re going through a crisis right now, please look after yourself first and wait to apply.</p>
+          <p>
+            If you’re going through a crisis right now, please look after yourself first and wait to
+            apply.
+          </p>
           <p>
             If you are struggling right now, call or text 988 (US and Canada). In the US, you can
             also text HOME to 741741.
