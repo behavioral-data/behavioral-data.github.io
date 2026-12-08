@@ -39,7 +39,7 @@ const FACTS = [
 ];
 
 const NEEDS = [
-  'be an adult in the US or Canada who’s used AI chatbots for at least six months in total',
+  'be an adult in the US or Canada who’s used AI chatbots for at least six months in total (a couple of months less is fine, this is a rough guide)',
   'read and speak English',
   'have a laptop or desktop computer and a reliable internet connection',
   `have your past conversations in ${APPS} that you can still open`,
@@ -173,10 +173,11 @@ export default function Study() {
             </h2>
             <DetailRow question="Who can join?">
               <p>
-                Adults in the US or Canada who’ve used AI chatbots for at least six months in total,
-                and who have past conversations in {APPS}. We’re looking for people who want to
-                understand their own AI use, past and present, and work out what healthy AI use
-                looks like for them. You’ll also help shape how AI chatbots are tested for safety.
+                Adults in the US or Canada who’ve used AI chatbots for at least six months in total
+                (a couple of months less is fine, this is a rough guide), and who have past
+                conversations in {APPS}. We’re looking for people who want to understand their own
+                AI use, past and present, and work out what healthy AI use looks like for them.
+                You’ll also help shape how AI chatbots are tested for safety.
               </p>
               <p>
                 Whether your experiences with AI have been helpful, harmful or mixed, you’re welcome
