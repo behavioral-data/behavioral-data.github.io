@@ -263,7 +263,7 @@ export default function Study() {
             <DetailRow question="Who runs the study?">
               <p>
                 A research team at the University of Washington, in collaboration with Data &amp;
-                Society and the Human Line Project.
+                Society, the Human Line Project and CoralMind.
               </p>
             </DetailRow>
           </section>
